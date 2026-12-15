@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# Entornos virtuales
+venv/
+env/
+.venv/
+conda/
+
+# Datos pesados o salidas grandes (ajustar según necesites)
+*.nii
+*.nii.gz
+*.fif
+*.edf
+*.set
+*.fdt
+*.vhdr
+*.vmrk
+*.eeg
+*.mat
+*.csv
+*.tsv
+*.parquet
+*.zip
+*.tar.gz
+
+# Sistema y VS Code
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/settings.json
